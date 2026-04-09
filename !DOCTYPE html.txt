@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sembrando Esperanza | Proyecto Social</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nature-green': '#2F855A',
+                        'earth-brown': '#7B3F00',
+                        'light-bg': '#F0FDF4'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f9fafb;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Merriweather', serif;
+        }
+        .entrada-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            margin-bottom: 3rem;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-nature-green text-white shadow-lg fixed w-full z-50 top-0">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="font-serif font-bold text-xl flex items-center gap-2">
+                    <i class="fa-solid fa-leaf"></i> Sembrando Esperanza
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-semibold">
+                    <a href="#contexto" class="hover:text-green-200 transition">1. Contexto</a>
+                    <a href="#problemas" class="hover:text-green-200 transition">2. Problemas</a>
+                    <a href="#plan" class="hover:text-green-200 transition">3. Plan de Trabajo</a>
+                    <a href="#ods" class="hover:text-green-200 transition">4. Análisis ODS</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden mobile-menu md:hidden bg-green-800">
+            <ul class="">
+                <li><a href="#contexto" class="block text-sm px-2 py-4 hover:bg-green-700 transition">1. Contexto</a></li>
+                <li><a href="#problemas" class="block text-sm px-2 py-4 hover:bg-green-700 transition">2. Problemas</a></li>
+                <li><a href="#plan" class="block text-sm px-2 py-4 hover:bg-green-700 transition">3. Plan de Trabajo</a></li>
+                <li><a href="#ods" class="block text-sm px-2 py-4 hover:bg-green-700 transition">4. Análisis ODS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="bg-light-bg pt-28 pb-16 border-b border-green-200">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <span class="text-nature-green font-bold tracking-wider uppercase text-sm mb-2 block">Proyecto Social de Formación — PRAC1010</span>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Huerta Productiva para el Refugio Lancer, Palmira</h1>
+            <p class="text-lg text-gray-600 mb-8 font-serif italic">"El abandono que nadie ve: refugios informales, inseguridad alimentaria y responsabilidad social."</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-sm bg-white inline-flex p-4 rounded-lg shadow-sm border border-gray-100">
+                <div class="flex items-center gap-2"><i class="fa-solid fa-user text-nature-green"></i> <b>Estudiante:</b> Camila Ceballos V.</div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-graduation-cap text-nature-green"></i> <b>Carrera:</b> Ing. Industrial</div>
+                <div class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-nature-green"></i> <b>Lugar:</b> Barrio El Retiro, Palmira</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 py-12">
+
+        <!-- Entrada 1: Contexto -->
+        <section id="contexto" class="entrada-card pt-16 -mt-16">
+            <div class="bg-nature-green text-white p-6 md:p-8">
+                <span class="text-green-200 font-semibold tracking-wide text-sm uppercase">Entrada 1</span>
+                <h2 class="text-3xl font-bold mt-2">Contexto Territorial y Social</h2>
+            </div>
+            <div class="p-6 md:p-8">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Palmira y el cuidado invisible de los animales vulnerables</h3>
+                <p class="mb-4 text-gray-700 leading-relaxed">
+                    Palmira, conocida como la 'Villa de las Palmas', es el segundo municipio más poblado del departamento del Valle del Cauca, con una población estimada superior a los 320.000 habitantes. Su economía se sustenta en la agroindustria azucarera, el comercio y los servicios. Sin embargo, este dinamismo económico coexiste con profundas brechas sociales que afectan a amplios sectores de la población, especialmente en barrios periféricos como El Retiro, donde comunidades de bajos ingresos enfrentan dificultades de acceso a servicios básicos.
+                </p>
+
+                <!-- ESPACIO PARA FOTO DEL REFUGIO / PATIO -->
+                <div class="my-6">
+                    <div class="w-full h-80 bg-gray-200 rounded-xl flex flex-col items-center justify-center text-gray-500 overflow-hidden border-2 border-dashed border-gray-300 relative group">
+                        <!-- INSTRUCCIÓN PARA LA FOTO: Reemplaza 'ruta-de-tu-foto.jpg' con el nombre de tu imagen -->
+                        <img src="ruta-de-tu-foto-refugio.jpg" alt="Refugio Lancer" class="absolute inset-0 w-full h-full object-cover hidden group-hover:block opacity-0">
+                        <i class="fa-solid fa-camera text-4xl mb-2"></i>
+                        <p class="text-sm font-semibold">[Inserta aquí tu foto del Refugio Lancer o del Patio]</p>
+                        <p class="text-xs text-gray-400 mt-1">Reemplaza 'ruta-de-tu-foto-refugio.jpg' en el código HTML</p>
+                    </div>
+                </div>
+
+                <div class="bg-green-50 border-l-4 border-nature-green p-5 mb-6 shadow-sm">
+                    <p class="text-gray-800 font-serif italic text-lg">
+                        En este contexto, Dirley sostiene sola el <strong>Refugio Lancer</strong>: un espacio en su patio (Casa 22) donde alberga perros viejos y enfermos que el mundo abandonó. Su labor es silenciosa, continua y profundamente necesaria.
+                    </p>
+                </div>
+                <h4 class="font-bold text-gray-800 mb-2">Datos del Territorio:</h4>
+                <ul class="list-disc pl-5 text-gray-700 space-y-2 mb-6">
+                    <li><strong>Municipio:</strong> Palmira, Valle del Cauca, Colombia.</li>
+                    <li><strong>Ubicación:</strong> Barrio El Retiro, Casa 22.</li>
+                    <li><strong>Clima:</strong> 1.001 m.s.n.m. — Temperatura media 23°C, tropical. Condiciones ideales para cultivos de ciclo corto (zanahoria, acelga, espinaca, pepino).</li>
+                    <li><strong>Espacio de intervención:</strong> Patio del Refugio Lancer.</li>
+                </ul>
+                <div class="w-full h-64 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500 overflow-hidden border">
+                    <div class="text-center">
+                        <i class="fa-solid fa-map-location-dot text-4xl mb-2"></i>
+                        <p>[Imagen de mapa: Ubicación Barrio El Retiro, Palmira]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Entrada 2: Problemas -->
+        <section id="problemas" class="entrada-card pt-16 -mt-16">
+            <div class="bg-earth-brown text-white p-6 md:p-8">
+                <span class="text-amber-200 font-semibold tracking-wide text-sm uppercase">Entrada 2</span>
+                <h2 class="text-3xl font-bold mt-2">Problemáticas Identificadas</h2>
+            </div>
+            <div class="p-6 md:p-8 space-y-10">
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    A través de la Guía Multidimensional, se identificaron dos problemáticas estructurales que están profundamente interconectadas y exigen una respuesta desde la responsabilidad social universitaria.
+                </p>
+
+                <!-- Problema 1 Profundo -->
+                <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+                    <h3 class="text-2xl font-bold text-earth-brown border-b-2 border-orange-100 pb-3 mb-5 flex items-center gap-3">
+                        <i class="fa-solid fa-paw text-orange-400"></i> 1. Abandono y maltrato animal en Palmira
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-location-crosshairs text-gray-400"></i> Análisis Local (Palmira)</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">El número de perros en situación de calle ha aumentado sostenidamente, concentrándose en barrios periféricos. El Centro de Zoonosis opera con recursos insuficientes y los programas de esterilización son de baja cobertura. La iniciativa de Dirley suple esta ausencia estatal en la medida de sus posibilidades.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-flag text-gray-400"></i> Análisis Nacional (Colombia)</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">Colombia cuenta con más de cinco millones de perros en situación de calle. Aunque la Ley 1774 de 2016 tipificó el maltrato animal, su aplicación es débil. Los refugios informales operan sin reconocimiento legal, sin acceso a financiamiento público y con dependencia total de la solidaridad.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-globe text-gray-400"></i> Análisis Global</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">En América Latina hay más de 30 millones de perros en la calle (OPS/OMS). Es un problema de salud pública y sostenibilidad. La Declaración Universal de los Derechos de los Animales (UNESCO, 1978) respalda éticamente la intervención del refugio.</p>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4 mt-4 bg-orange-50 p-4 rounded-lg">
+                            <div>
+                                <h4 class="font-bold text-orange-900 text-sm mb-2">Causas Históricas y Socioculturales</h4>
+                                <p class="text-sm text-orange-800">Visión utilitarista heredada donde el animal vale por su función. Falta de cultura de esterilización por barreras económicas y ausencia de educación. Ausencia histórica de políticas públicas integrales.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-orange-900 text-sm mb-2">Efectos Múltiples</h4>
+                                <p class="text-sm text-orange-800">Deterioro de la salud animal, riesgos de zoonosis urbanas, carga emocional/económica extrema para rescatistas independientes y normalización de la crueldad.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ESPACIO PARA FOTO DE LOS PERRITOS -->
+                <div class="my-6">
+                    <div class="w-full h-64 bg-gray-100 rounded-xl flex flex-col items-center justify-center text-gray-400 overflow-hidden border-2 border-dashed border-gray-300 relative group">
+                        <img src="ruta-de-tu-foto-perritos.jpg" alt="Perritos del Refugio" class="absolute inset-0 w-full h-full object-cover hidden group-hover:block opacity-0">
+                        <i class="fa-solid fa-images text-4xl mb-2"></i>
+                        <p class="text-sm font-semibold">[Inserta aquí una foto de los perritos del refugio]</p>
+                        <p class="text-xs text-gray-400 mt-1">Reemplaza 'ruta-de-tu-foto-perritos.jpg' en el código</p>
+                    </div>
+                </div>
+
+                <!-- Problema 2 Profundo -->
+                <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+                    <h3 class="text-2xl font-bold text-nature-green border-b-2 border-green-100 pb-3 mb-5 flex items-center gap-3">
+                        <i class="fa-solid fa-bowl-food text-nature-green"></i> 2. Inseguridad alimentaria en el Refugio Lancer
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-location-crosshairs text-gray-400"></i> Análisis Local (El Retiro, Palmira)</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">Dirley alberga perros que requieren dietas específicas y medicamentos. Su alimentación depende de donaciones inconstantes. Sin embargo, Palmira tiene condiciones climáticas (23°C) excelentes para la agricultura urbana, lo que representa una oportunidad no explorada.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-flag text-gray-400"></i> Análisis Nacional (Colombia)</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">El Plan Nacional de Seguridad Alimentaria (PNSAN) se orienta exclusivamente a humanos, dejando un vacío institucional. La pandemia evidenció que la dependencia de donaciones es insostenible. La agricultura urbana comunitaria se presenta como la mejor alternativa técnica.</p>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4 mt-4 bg-green-50 p-4 rounded-lg">
+                            <div>
+                                <h4 class="font-bold text-green-900 text-sm mb-2">Causas Estructurales</h4>
+                                <p class="text-sm text-green-800">Invisibilidad institucional de los refugios, exclusión política de las agendas de seguridad alimentaria, altos costos de dietas especializadas y falta de estrategias de autogestión en las organizaciones locales.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-green-900 text-sm mb-2">Efectos y Justificación</h4>
+                                <p class="text-sm text-green-800">Acelera el deterioro físico de los perros enfermos y genera desgaste extremo en Dirley. Implementar una huerta productiva mitigará esto reduciendo costos, generando autonomía e inspirando a la comunidad.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Entrada 3: Plan de Trabajo -->
+        <section id="plan" class="entrada-card pt-16 -mt-16">
+            <div class="bg-blue-800 text-white p-6 md:p-8">
+                <span class="text-blue-200 font-semibold tracking-wide text-sm uppercase">Entrada 3</span>
+                <h2 class="text-3xl font-bold mt-2">Plan de Trabajo</h2>
+                <p class="mt-2 text-blue-100">Implementación de la Huerta Productiva paso a paso.</p>
+            </div>
+            <div class="p-0 md:p-2 overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-gray-100 text-gray-700 text-sm uppercase tracking-wide">
+                            <th class="p-4 border-b">Fase</th>
+                            <th class="p-4 border-b">Actividad & Estrategia</th>
+                            <th class="p-4 border-b">Duración</th>
+                            <th class="p-4 border-b">Indicadores</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700 text-sm">
+                        <tr class="border-b hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-blue-800 align-top">Actividad 1</td>
+                            <td class="p-4 align-top">
+                                <strong>Diagnóstico del patio y necesidades alimentarias</strong><br>
+                                Visita presencial al refugio para observar el espacio, conocer a los animales y registrar necesidades mediante ficha de diagnóstico.
+                            </td>
+                            <td class="p-4 align-top whitespace-nowrap">Semana 1<br>(4 horas)</td>
+                            <td class="p-4 align-top">1 diagnóstico documentado con fotos.</td>
+                        </tr>
+                        <tr class="border-b hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-blue-800 align-top">Actividad 2</td>
+                            <td class="p-4 align-top">
+                                <strong>Preparación y adquisición de insumos</strong><br>
+                                Acondicionar el patio (limpieza, materas/camas con materiales reciclados). Adquirir semillas (zanahoria, acelga, espinaca, pepino), tierra y herramientas.
+                            </td>
+                            <td class="p-4 align-top whitespace-nowrap">Semana 2<br>(4 horas)</td>
+                            <td class="p-4 align-top">1 espacio de huerta preparado. Lista de insumos adquirida.</td>
+                        </tr>
+                        <tr class="border-b hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-blue-800 align-top">Actividad 3</td>
+                            <td class="p-4 align-top">
+                                <strong>Siembra y establecimiento de rutinas</strong><br>
+                                Ejecutar la siembra con Dirley. Establecer protocolo de riego, abonado y cuidado para garantizar autonomía organizativa.
+                            </td>
+                            <td class="p-4 align-top whitespace-nowrap">Semanas 3-4<br>(8 horas)</td>
+                            <td class="p-4 align-top">Mín. 4 tipos de cultivos sembrados. Protocolo entregado a Dirley.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-blue-800 align-top">Actividad 4</td>
+                            <td class="p-4 align-top">
+                                <strong>Seguimiento, cosecha y evaluación</strong><br>
+                                Monitorear crecimiento, realizar primera cosecha, integrarla a la dieta canina y evaluar impacto mediante informe final.
+                            </td>
+                            <td class="p-4 align-top whitespace-nowrap">Semanas 5-6<br>(8 horas)</td>
+                            <td class="p-4 align-top">Primera cosecha obtenida e integrada a la dieta. Informe final de impacto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="p-6 bg-yellow-50 border-t border-yellow-200 text-sm text-yellow-800 flex items-start gap-3">
+                <i class="fa-solid fa-triangle-exclamation text-yellow-600 text-lg mt-0.5"></i>
+                <p><strong>IMPORTANTE:</strong> Este plan de trabajo está diseñado para ser validado por la docente Jully Patricia Leal antes de iniciar la ejecución física en el Barrio El Retiro.</p>
+            </div>
+        </section>
+
+        <!-- Entrada 4: Análisis de los ODS -->
+        <section id="ods" class="entrada-card pt-16 -mt-16">
+            <div class="bg-teal-700 text-white p-6 md:p-8">
+                <span class="text-teal-200 font-semibold tracking-wide text-sm uppercase">Entrada 4</span>
+                <h2 class="text-3xl font-bold mt-2">Análisis y Alineación con los ODS</h2>
+            </div>
+            <div class="p-6 md:p-8">
+                <p class="text-gray-700 mb-8 leading-relaxed">
+                    El proyecto <strong>"Sembrando Esperanza"</strong> no es solo una intervención técnica, sino una acción de responsabilidad social fuertemente alineada con la Agenda 2030 de la ONU. El bienestar animal y la seguridad alimentaria comunitaria se interceptan con los siguientes Objetivos de Desarrollo Sostenible:
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- ODS 2 -->
+                    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 bg-yellow-500 rounded-lg flex items-center justify-center text-white text-xl font-bold mb-4">
+                            2
+                        </div>
+                        <h3 class="font-bold text-gray-800 mb-2">Hambre Cero</h3>
+                        <p class="text-sm text-gray-600">
+                            Promueve la <strong>soberanía alimentaria</strong> y la agricultura sostenible. La huerta proveerá un suministro autónomo y nutritivo (hortalizas) que complementará la dieta de los animales rescatados, reduciendo la dependencia de donaciones y la vulnerabilidad alimentaria del refugio.
+                        </p>
+                    </div>
+
+                    <!-- ODS 11 -->
+                    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center text-white text-xl font-bold mb-4">
+                            11
+                        </div>
+                        <h3 class="font-bold text-gray-800 mb-2">Ciudades Sostenibles</h3>
+                        <p class="text-sm text-gray-600">
+                            Aborda la calidad de vida urbana integral. La existencia de poblaciones callejeras afecta la salud pública urbana. Apoyar refugios como el Lancer contribuye al manejo ético y sostenible de la fauna urbana dentro del tejido social de Palmira.
+                        </p>
+                    </div>
+
+                    <!-- ODS 15 -->
+                    <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center text-white text-xl font-bold mb-4">
+                            15
+                        </div>
+                        <h3 class="font-bold text-gray-800 mb-2">Vida de Ecosistemas</h3>
+                        <p class="text-sm text-gray-600">
+                            Reconoce la responsabilidad colectiva frente a la vida y los ecosistemas, lo que incluye éticamente el trato digno hacia la fauna doméstica abandonada. El proyecto visibiliza la necesidad de extender el respeto a la vida hacia quienes han sido descartados.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-8 border-t border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Reflexión Final</h3>
+                    <p class="text-gray-700 italic border-l-4 border-teal-600 pl-4">
+                        "Investigar sobre la inseguridad alimentaria de los refugios no fue solo un ejercicio académico: fue también un encuentro con la injusticia de un sistema que externaliza el cuidado de los más vulnerables en quienes menos tienen. Este proyecto es la convicción de que desde la Ingeniería Industrial y la responsabilidad social es posible aportar algo concreto, sostenible y digno."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 text-center text-sm">
+        <div class="max-w-4xl mx-auto px-4">
+            <p class="mb-2 text-white font-semibold">Proyecto Social de Formación — UNIMINUTO</p>
+            <p>Elaborado por: Camila Ceballos Vergara • Ingeniería Industrial</p>
+            <p>Práctica en Responsabilidad Social (PRAC1010) • Docente: Jully Patricia Leal</p>
+            <p class="mt-6 border-t border-gray-700 pt-6">© 2025 - 2026. Palmira, Valle del Cauca, Colombia.</p>
+        </div>
+    </footer>
+
+    <!-- Script for mobile menu -->
+    <script>
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>
